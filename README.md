@@ -77,18 +77,6 @@ A deliberate `psel_timer`/`psel_gpio` swap at the top level was confirmed to bre
   which would have meant no peripheral was ever selected — caught only by manually tracing why
   the typo didn't produce a compile error.
 
-## Running the tests
-
-```
-iverilog -g2012 -o sim rtl/<module>.sv tb/<module>_tb.sv && vvp sim
-```
-
-For the full integration test:
-
-```
-iverilog -g2012 -o sim rtl/*.sv tb/axi_apb_subsystem_tb.sv -s axi_apb_subsystem_tb && vvp sim
-```
-
 ## Status / next steps
 
 - [x] AXI-to-APB bridge
