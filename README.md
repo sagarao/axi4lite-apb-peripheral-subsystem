@@ -1,6 +1,6 @@
 # AXI4-Lite Peripheral Subsystem
 
-A portfolio SystemVerilog project implementing a complete AXI4-Lite peripheral subsystem: an
+A SystemVerilog project implementing a complete AXI4-Lite peripheral subsystem: an
 AXI-to-APB bridge, an APB address decoder, and three memory-mapped peripherals (Timer, GPIO, PWM),
 assembled into one top-level integration and verified end-to-end.
 
